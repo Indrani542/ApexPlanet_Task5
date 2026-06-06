@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini E-Commerce Store</title>
+    <style>
+        body{
+            font-family: Arial;
+            margin:20px;
+        }
+
+        .product{
+            border:1px solid #ccc;
+            padding:10px;
+            margin:10px 0;
+        }
+
+        button{
+            padding:8px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Mini E-Commerce Store</h1>
+
+<input
+type="text"
+id="search"
+placeholder="Search Product"
+onkeyup="searchProducts()">
+
+<button onclick="sortProducts()">
+Sort By Price
+</button>
+
+<div id="products"></div>
+
+<hr>
+
+<h2>Cart</h2>
+
+<div id="cart"></div>
+
+<h3 id="total">Total: ₹0</h3>
+
+<script src="script.js"></script>
+
+</body>
+</html>
